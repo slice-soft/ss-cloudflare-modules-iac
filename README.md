@@ -91,6 +91,12 @@ ss-cloudflare-modules-iac/
 
 There is no generic `cdn` module for now. In Cloudflare that concept is too broad and would produce a weak API full of optional flags.
 
+## Community
+
+- 💬 **Questions and chat:** [SliceSoft Discord](https://discord.gg/JTTXyX5cEQ), channel `#help-libs`
+- 🐛 **Bugs, ideas and proposals:** [open an issue](https://github.com/slice-soft/ss-cloudflare-modules-iac/issues/new/choose)
+- 📜 **Governance:** the rules for every SliceSoft project live in [ss-community](https://github.com/slice-soft/ss-community)
+
 ## License
 
 MIT
